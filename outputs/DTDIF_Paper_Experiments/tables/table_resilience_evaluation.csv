@@ -1,0 +1,4 @@
+policy,mean_health,final_health,minimum_health,loss_auc,mean_action_strength,total_response_cost,total_false_response_cost,loss_reduction_vs_no_response,interpretation
+no_response,0.342521,0.339737,0.247754,0.657479,0.0,0.0,0.0,0.0,Reference trajectory without active response.
+probability_response,0.408467,0.40481,0.327012,0.591533,0.391946,66.174591,0.121679,0.1003,Response based on calibrated detector probability.
+dtdif_response,0.427329,0.422829,0.351532,0.572671,0.429032,72.436,0.12,0.128989,Response based on risk-aware DTDIF decision prioritization.

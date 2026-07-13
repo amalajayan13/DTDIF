@@ -1,0 +1,3 @@
+dataset,feature_set,protocol,method,f1,balanced_accuracy,false_alarm_rate,attack_recall,interpretation
+ToN-IoT,complete,stratified split,RandomForest probability,0.9991151678852512,0.9981153388804371,,0.9991306777608743,High-performing base detector for downstream decision analysis.
+ToN-IoT,complete,validation-tuned decision layer,Two-stage DTDIF,0.9990531625921615,0.9978808624918502,0.0034,0.9991617249837003,Risk-aware escalation with response prioritization.

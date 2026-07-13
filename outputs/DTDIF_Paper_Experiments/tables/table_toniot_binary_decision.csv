@@ -1,0 +1,5 @@
+dataset,feature_set,protocol,method,f1,balanced_accuracy,false_alarm_rate,attack_recall,interpretation,result_group,probability_f1,two_stage_f1,f1_difference,probability_false_alarm_rate,two_stage_false_alarm_rate
+ToN-IoT,complete,stratified split,RandomForest probability,0.999115,0.998115,,0.999131,High-performing base detector for downstream decision analysis.,stratified_decision,,,,,
+ToN-IoT,complete,validation-tuned decision layer,Two-stage DTDIF,0.999053,0.997881,0.0034,0.999162,Risk-aware escalation with response prioritization.,stratified_decision,,,,,
+ToN-IoT,restricted,src_ip grouped split,,,,,,Host-level generalization evidence.,grouped_generalization,0.948679,0.958486,0.009808,0.29185,0.237504
+ToN-IoT,restricted,endpoint_pair grouped split,,,,,,Communication-pair generalization evidence.,grouped_generalization,0.970719,0.983161,0.012442,0.093513,0.095124

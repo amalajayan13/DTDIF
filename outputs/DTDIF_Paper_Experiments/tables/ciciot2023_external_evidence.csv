@@ -1,0 +1,5 @@
+dataset,protocol,method,f1,balanced_accuracy,false_alarm_rate,holdout_recall,interpretation
+CICIoT2023,balanced binary split,RandomForest probability,0.9134958844541078,0.8961060606060607,,,External binary detection baseline.
+CICIoT2023,balanced binary split,Two-stage DTDIF,0.9131451738655856,0.8973863636363637,0.0925,,Comparable binary performance with risk-aware response decisions.
+CICIoT2023,unseen attack-family holdout,Probability threshold,0.7455540587222049,,0.0915925925925926,0.764662962962963,External attack-family shift baseline.
+CICIoT2023,unseen attack-family holdout,Two-stage DTDIF,0.7465919118114386,,0.09253703703703703,0.7668481481481481,External robustness result under attack-family shift.

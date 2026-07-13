@@ -1,0 +1,3 @@
+dataset,rows,features_used,restricted_features,binary_classes,attack_classes,attack_ratio,protocol_role
+ToN-IoT network,211043,34,19.0,2,10,0.763081,"Primary dataset for detector training, decision analysis, grouped generalization, and resilience evaluation."
+CICIoT2023,53000,39,,2,34,0.622642,"External validation dataset for binary detection, unseen-family robustness, and multiclass attack analysis."

@@ -1,0 +1,5 @@
+decision,count,proportion,dataset,feature_set
+contain,19181,0.45442915018124097,ToN-IoT,complete
+monitor,9993,0.23675045606387263,ToN-IoT,complete
+isolate,8006,0.18967518775616574,ToN-IoT,complete
+investigate,5029,0.11914520599872065,ToN-IoT,complete

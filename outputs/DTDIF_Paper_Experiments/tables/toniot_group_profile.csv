@@ -1,0 +1,4 @@
+group_column,unique_groups,largest_group,median_group_size,mixed_label_groups,pure_normal_groups,pure_attack_groups
+src_ip,51,61633,335.0,8,32,11
+dst_ip,753,47795,3.0,36,522,195
+endpoint_pair,1004,21450,3.0,3,637,364

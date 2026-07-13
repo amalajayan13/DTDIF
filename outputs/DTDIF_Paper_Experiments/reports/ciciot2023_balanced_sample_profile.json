@@ -1,0 +1,12 @@
+{
+  "dataset": "CICIoT2023 balanced pilot",
+  "rows": 53000,
+  "columns": 42,
+  "missing_values": 9,
+  "duplicate_rows": 149,
+  "labels": 34,
+  "families": 10,
+  "binary_attack_ratio": 0.6226415094339622,
+  "benign_cap": 20000,
+  "attack_label_cap": 1000
+}

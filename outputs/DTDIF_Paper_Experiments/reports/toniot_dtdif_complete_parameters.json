@@ -1,0 +1,21 @@
+{
+  "feature_set": "complete",
+  "max_validation_false_alarm_rate": 0.01,
+  "probability_threshold": 0.42,
+  "risk_threshold": 0.26,
+  "two_stage_policy": {
+    "p_threshold": 0.56,
+    "risk_threshold": 0.39,
+    "high_risk_threshold": 0.5416159797371147,
+    "validation_false_alarm_rate": 0.003125,
+    "validation_attack_recall": 0.999379050723794,
+    "validation_f1": 0.9992045476592359
+  },
+  "fit_seconds": 7.689568519592285,
+  "train_rows": 135067,
+  "validation_rows": 33767,
+  "test_rows": 42209,
+  "features": 34,
+  "numeric_features": 16,
+  "categorical_features": 18
+}

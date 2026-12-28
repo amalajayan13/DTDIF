@@ -1,0 +1,30 @@
+{
+  "dataset": "ToN-IoT network",
+  "rows": 211043,
+  "columns": 44,
+  "missing_values": 0,
+  "duplicate_rows": 20569,
+  "binary_target": "label",
+  "multiclass_target": "type",
+  "binary_classes": {
+    "0": 50000,
+    "1": 161043
+  },
+  "attack_types": {
+    "normal": 50000,
+    "backdoor": 20000,
+    "ddos": 20000,
+    "dos": 20000,
+    "injection": 20000,
+    "password": 20000,
+    "scanning": 20000,
+    "ransomware": 20000,
+    "xss": 20000,
+    "mitm": 1043
+  },
+  "dtype_counts": {
+    "object": 27,
+    "int64": 16,
+    "float64": 1
+  }
+}

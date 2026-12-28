@@ -1,0 +1,9 @@
+source_dataset,target_dataset,method,p_threshold,f1,attack_recall,false_alarm_rate,balanced_accuracy,validation_false_alarm_rate,constraint_met,risk_threshold,high_risk_threshold,probability_roc_auc,risk_roc_auc,test_attack_ratio
+ToN-IoT,ToN-IoT,probability_tuned,0.44,0.99584,0.995964,0.0138,0.991082,0.012875,True,,,0.999425,0.992402,0.763084
+ToN-IoT,ToN-IoT,two_stage_dtdif,0.52,0.996001,0.997609,0.0181,0.989755,0.017125,True,0.25,0.494903,0.999425,0.992402,0.763084
+ToN-IoT,CICIoT2023,probability_tuned,0.44,0.643484,0.727576,0.88075,0.423413,0.012875,True,,,0.331934,0.267008,0.622642
+ToN-IoT,CICIoT2023,two_stage_dtdif,0.52,0.660626,0.751212,0.863,0.444106,0.017125,True,0.25,0.494903,0.331934,0.267008,0.622642
+CICIoT2023,ToN-IoT,probability_tuned,0.6,0.848389,0.95641,0.9606,0.497905,0.099688,True,,,0.765835,0.350126,0.763084
+CICIoT2023,ToN-IoT,two_stage_dtdif,0.6,0.848389,0.95641,0.9606,0.497905,0.099688,True,0.43,0.43,0.765835,0.350126,0.763084
+CICIoT2023,CICIoT2023,probability_tuned,0.6,0.851303,0.79197,0.11325,0.83936,0.099688,True,,,0.913242,0.868003,0.622642
+CICIoT2023,CICIoT2023,two_stage_dtdif,0.6,0.851303,0.79197,0.11325,0.83936,0.099688,True,0.43,0.43,0.913242,0.868003,0.622642

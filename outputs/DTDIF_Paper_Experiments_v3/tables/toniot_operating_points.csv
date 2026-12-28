@@ -1,0 +1,15 @@
+dataset,protocol,run,method,p_threshold,f1,attack_recall,false_alarm_rate,balanced_accuracy,validation_false_alarm_rate,constraint_met,risk_threshold,high_risk_threshold
+ToN-IoT,stratified_complete,seed42,probability_default,0.5,0.9989599987582075,0.9990375360923965,0.0036,0.9977187680461983,,,,
+ToN-IoT,stratified_complete,seed42,probability_tuned,0.42,0.9990844054066637,0.9994101027663076,0.004,0.9977050513831538,0.003875,True,,
+ToN-IoT,stratified_complete,seed42,probability_tuned_same_grid,0.42,0.9990844054066637,0.9994101027663076,0.004,0.9977050513831538,0.003875,True,,
+ToN-IoT,stratified_complete,seed42,risk_score,,0.9989294524692411,0.9994721972119593,0.0052,0.9971360986059796,0.00475,True,0.26,
+ToN-IoT,stratified_complete,seed42,two_stage_dtdif,0.56,0.9990531625921615,0.9991617249837003,0.0034,0.99788086249185,0.003125,True,0.39,0.5416159797371147
+ToN-IoT,stratified_complete,seed42,probability_matched_false_alarm,,0.9989754734554486,0.9990064888695707,0.0034,0.9978032444347853,,,,
+ToN-IoT,stratified_complete,seed42,two_stage_probability_branch,0.56,0.9989132459790101,0.9988202055326151,0.0032,0.9978101027663075,,,,
+ToN-IoT,stratified_restricted,seed42,probability_default,0.5,0.9984788749883587,0.9986028749728337,0.0053,0.9966514374864168,,,,
+ToN-IoT,stratified_restricted,seed42,probability_tuned,0.43,0.9985418670306828,0.9992859138750039,0.0071,0.9960929569375019,0.0065,True,,
+ToN-IoT,stratified_restricted,seed42,probability_tuned_same_grid,0.44,0.9986038286122056,0.9992859138750039,0.0067,0.996292956937502,0.0065,True,,
+ToN-IoT,stratified_restricted,seed42,risk_score,,0.9983869967119549,0.9992859138750039,0.0081,0.9955929569375019,0.007125,True,0.23,
+ToN-IoT,stratified_restricted,seed42,two_stage_dtdif,0.44,0.9985883374959279,0.9992859138750039,0.0068,0.996242956937502,0.0065,True,0.29,0.35982418824606394
+ToN-IoT,stratified_restricted,seed42,probability_matched_false_alarm,,0.9985883374959279,0.9992859138750039,0.0068,0.996242956937502,,,,
+ToN-IoT,stratified_restricted,seed42,two_stage_probability_branch,0.44,0.9986038286122056,0.9992859138750039,0.0067,0.996292956937502,,,,

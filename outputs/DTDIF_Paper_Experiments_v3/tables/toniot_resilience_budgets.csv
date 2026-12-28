@@ -1,0 +1,7 @@
+policy,mean_action_strength,maximum_action_strength
+no_response,0.0,0.0
+probability_response,0.39194597441352325,0.608926020999808
+probability_flat_dtdif_budget,0.4290317230922314,0.5618678250077566
+probability_graded_dtdif_budget,0.4290317230922314,0.5673696519900836
+dtdif_response,0.4290317230922314,0.85
+dtdif_probability_budget,0.39194597441352336,0.7765255115642689

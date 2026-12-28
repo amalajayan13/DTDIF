@@ -1,0 +1,18 @@
+{
+  "max_validation_false_alarm_rate": 0.1,
+  "probability_threshold": 0.51,
+  "risk_threshold": 0.24,
+  "two_stage_policy": {
+    "p_threshold": 0.52,
+    "risk_threshold": 0.29,
+    "high_risk_threshold": 0.3244646570855053,
+    "validation_false_alarm_rate": 0.093125,
+    "validation_attack_recall": 0.8945075757575758,
+    "validation_f1": 0.9169983496747889
+  },
+  "fit_seconds": 3.1049208641052246,
+  "train_rows": 33920,
+  "validation_rows": 8480,
+  "test_rows": 10600,
+  "features": 39
+}

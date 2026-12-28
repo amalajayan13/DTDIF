@@ -1,0 +1,15 @@
+protocol,method,f1_mean,f1_std,attack_recall_mean,attack_recall_std,false_alarm_rate_mean,false_alarm_rate_std,balanced_accuracy_mean,balanced_accuracy_std
+grouped_src_ip,probability_default,0.950996,0.041698,0.969106,0.052316,0.225686,0.177189,0.87171,0.098048
+grouped_src_ip,probability_tuned,0.918424,0.11448,0.901707,0.185473,0.132356,0.15615,0.884675,0.089
+grouped_src_ip,probability_tuned_same_grid,0.949427,0.072777,0.954149,0.109194,0.165866,0.152951,0.894142,0.100899
+grouped_src_ip,risk_score,0.487747,0.435669,0.464196,0.449068,0.160855,0.153378,0.651671,0.159529
+grouped_src_ip,two_stage_dtdif,0.949472,0.072664,0.95436,0.109078,0.166407,0.153408,0.893976,0.100949
+grouped_src_ip,probability_matched_false_alarm,0.951518,0.069681,0.957698,0.10429,0.166407,0.153408,0.895645,0.100151
+grouped_src_ip,two_stage_probability_branch,0.949427,0.072777,0.954149,0.109194,0.165866,0.152951,0.894142,0.100899
+grouped_endpoint_pair,probability_default,0.982426,0.020412,0.990499,0.013957,0.083331,0.138371,0.953584,0.067829
+grouped_endpoint_pair,probability_tuned,0.975356,0.032161,0.988814,0.007422,0.133261,0.246183,0.927777,0.122141
+grouped_endpoint_pair,probability_tuned_same_grid,0.972617,0.035782,0.991457,0.00639,0.161096,0.26861,0.915181,0.133211
+grouped_endpoint_pair,risk_score,0.906325,0.186697,0.90686,0.236876,0.164103,0.267935,0.871378,0.157356
+grouped_endpoint_pair,two_stage_dtdif,0.972859,0.035934,0.99206,0.006695,0.16147,0.268316,0.915295,0.133245
+grouped_endpoint_pair,probability_matched_false_alarm,0.973044,0.036014,0.992426,0.006382,0.16147,0.268316,0.915478,0.133331
+grouped_endpoint_pair,two_stage_probability_branch,0.972469,0.035669,0.991031,0.006662,0.160615,0.268584,0.915208,0.13309

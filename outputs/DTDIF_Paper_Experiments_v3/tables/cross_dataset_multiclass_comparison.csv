@@ -1,0 +1,5 @@
+dataset,task,setting,best_model,classes,accuracy,balanced_accuracy,macro_f1,weighted_f1,interpretation
+CICIoT2023,family_multiclass,balanced_sample,RandomForest,10,0.779245283018868,0.6026583333333333,0.6172723370056944,0.7708094762371575,Attack-family classification on the balanced CICIoT2023 sample.
+CICIoT2023,label_multiclass,balanced_sample,RandomForest,34,0.7204716981132075,0.6099485294117648,0.6197602239648791,0.7057345811482613,Fine-grained attack-label classification on the balanced CICIoT2023 sample.
+ToN-IoT,type_multiclass,complete_features,RandomForest,10,0.9880120353479116,0.9828118421052631,0.9600653588308434,0.9885035378805971,Attack-type classification using the complete feature set.
+ToN-IoT,type_multiclass,restricted_features,RandomForest,10,0.9696036390343292,0.9602540909090911,0.9397914777233692,0.970217804708669,Attack-type classification under feature restriction.

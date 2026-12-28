@@ -1,0 +1,11 @@
+,benign,bruteforce,ddos,dos,malware,mirai,recon,spoofing,vulnerability_scan,web
+benign,3639,28,0,0,5,0,76,28,47,177
+bruteforce,61,83,0,0,2,0,9,4,2,39
+ddos,0,0,1995,404,0,0,0,1,0,0
+dos,0,0,178,622,0,0,0,0,0,0
+malware,54,0,0,0,22,0,6,3,0,115
+mirai,0,0,6,1,0,593,0,0,0,0
+recon,282,16,0,0,4,0,353,9,21,115
+spoofing,53,0,0,0,3,0,6,315,1,22
+vulnerability_scan,74,2,0,0,1,0,41,2,32,48
+web,277,9,0,0,29,0,43,18,18,606

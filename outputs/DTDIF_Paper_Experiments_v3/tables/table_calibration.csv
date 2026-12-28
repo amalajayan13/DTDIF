@@ -1,0 +1,7 @@
+dataset,protocol,brier,brier_skill,ece,brier_isotonic,ece_isotonic
+ToN-IoT,stratified_complete,0.001536,0.991506,0.0086,0.001087,0.000427
+ToN-IoT,stratified_restricted,0.001934,0.989301,0.006997,0.001764,0.000772
+ToN-IoT,grouped_src_ip,0.051012,0.714183,0.065168,0.072935,0.085992
+ToN-IoT,grouped_endpoint_pair,0.022863,0.874298,0.03078,0.036179,0.0393
+CICIoT2023,balanced_split,0.077053,0.672058,0.021861,0.076492,0.01295
+CICIoT2023,family_holdout,0.098896,0.428206,0.10723,0.103299,0.112552
